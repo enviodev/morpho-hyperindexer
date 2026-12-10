@@ -1,4 +1,4 @@
-import { indexer, Morpho } from "envio";
+import { indexer } from "envio";
 import {
   marketId,
   positionId,

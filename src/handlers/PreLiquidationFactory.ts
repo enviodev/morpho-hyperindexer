@@ -1,4 +1,4 @@
-import { indexer, PreLiquidationFactory } from "envio";
+import { indexer } from "envio";
 import { preLiquidationContractId, marketId } from "../utils/ids.js";
 
 indexer.onEvent(

@@ -1,4 +1,4 @@
-import { indexer, MetaMorphoFactory, MetaMorpho } from "envio";
+import { indexer } from "envio";
 import { getDecimals } from "../effects/getDecimals.js";
 import {
   ZERO_ADDRESS,
@@ -29,6 +29,7 @@ indexer.onEvent(
   async ({ event, context }) => {
   const decimalsUnderlying = await context.effect(getDecimals, {
     address: event.params.asset,
+    chainId: event.chainId,
   });
   const decimalsOffset = Math.max(0, 18 - decimalsUnderlying);
 

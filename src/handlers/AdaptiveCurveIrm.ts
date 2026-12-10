@@ -1,4 +1,4 @@
-import { indexer, AdaptiveCurveIRM } from "envio";
+import { indexer } from "envio";
 import { marketId } from "../utils/ids.js";
 
 indexer.onEvent(
